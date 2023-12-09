@@ -1,7 +1,7 @@
 | Byte | Valeur | Description | Commentaire |
 |---|---|---|---|
-| 1 | 0x80 | Adresse de destination | Chaudière |
-| 2 | 0x08 | Adresse de source | Satellite |
+| 1 | | Adresse de destination | Sonde |
+| 2 | 0x80 | Adresse de source | Chaudiere |
 | 3 |  | Request Id | accusé de reception |
 | 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |

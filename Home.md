@@ -27,7 +27,7 @@ void setup() {
     state = radio.setFrequencyDeviation(50.0);
     state = radio.setRxBandwidth(250.0);
     state = radio.setPreambleLength(4);
-    int network_id[] = {0x12, 0x34, 0x45, 0x67};
+    uint8_t network_id[] = {0xFF, 0xFF, 0xFF, 0xFF};
     state = radio.setSyncWord(network_id, sizeof(network_id));
 }
 
@@ -43,3 +43,12 @@ void loop() {
     }
 }
 ```
+Delete the Visio module of your boiler and re-add it
+you will see on the console of your Heltec that 3 line will be received.
+
+```bash
+RECEIVED [11] : 00 80 33 D8 02 41 04 NN NN NN NN 
+RECEIVED [11] : 00 80 1A 04 02 41 04 NN NN NN NN 
+RECEIVED [14] : 80 08 1A 04 82 41 03 23 12 06 01 27 00 02
+```
+The NN part is the boiler id

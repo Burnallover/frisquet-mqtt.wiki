@@ -57,8 +57,7 @@ The NN part is the network boiler id
 
 # Configuration
 
-When you know the network id of your boiler, you can use the code present in the main.cpp of this repository by modifiying lines
-
+When you know your boiler's network ID, you can use the code in this repository's main.cpp file to modify the following lines :
 ```bash
 11 // Configuration Wifi
 12 const char* ssid = "ssid wifi";  // Mettre votre SSID Wifi

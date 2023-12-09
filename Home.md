@@ -45,8 +45,7 @@ void loop() {
     }
 }
 ```
-Delete the Visio module of your boiler and re-add it.
-you will see on the console of your Heltec that some lines will be received.
+Remove the Visio module from your boiler and readjust it. You'll see on your Heltec console that lines will be received.
 
 ```bash
 RECEIVED [11] : 00 80 33 D8 02 41 04 NN NN NN NN 

@@ -8,11 +8,11 @@ Most of this code was found on https://forum.hacf.fr/t/pilotage-chaudiere-frisqu
 2. user and password for mqtt 
 3. IP of Mosquitto broker
 4. SSID and password of the wifi
-5. Network id of your boiler
+5. boiler's network ID
 
-# how to retrieve the network boiler id
+# how to retrieve the boiler's network ID
 
-to retrieve the network boiler id you have to: 
+to retrieve the boiler's network ID you have to: 
 
 1. put this code on the heltec_wifi_lora_32_V3
 ```bash
@@ -53,7 +53,7 @@ RECEIVED [11] : 00 80 33 D8 02 41 04 NN NN NN NN
 RECEIVED [11] : 00 80 1A 04 02 41 04 NN NN NN NN 
 RECEIVED [14] : 80 08 1A 04 82 41 03 23 12 06 01 27 00 02
 ```
-The NN part is the network boiler id
+The NN part is the boiler's network ID
 
 # Configuration
 

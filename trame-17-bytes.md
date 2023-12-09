@@ -7,13 +7,13 @@
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
 | 6 | 0x17 |  |  |
 | 7 | 0x03 |  |  |
-| 8 |  | Année | `23` | 
-| 9 |  | Mois | `03` | 
-| 10 |  | Jour | `29` | 
-| 11 |  | Heure | `16` | 
-| 12 |  | Minute | `29` | 
-| 13 |  | Seconde | `48` | 
-| 14 |  | Mode de chauffe | 20= réduit, 28= confort | 
-| 15 |  | numéro séquentiel quotidien | change tous les jours a minuit|
+| 8 |  | |  | 
+| 9 |  | |  | 
+| 10 |  | |  | 
+| 11 |  | |  | 
+| 12 |  | |  | 
+| 13 |  | |  | 
+| 14 |  | |  | 
+| 15 |  | | |
 | 16 |  | Signe temp |  | 
 | 17 |  | Température | `48` | 

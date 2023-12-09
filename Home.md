@@ -1,5 +1,6 @@
-This arduino code is made for a heltec_wifi_lora_32_V3.
-It will automatically create a sensor named "Payload frisquet" in Home assistant. 
+This arduino code is made for a heltec_wifi_lora_32_V3. 
+It will automatically create a sensor named "Payload frisquet" in Home Assistant. 
+Most of this code was found on https://forum.hacf.fr/t/pilotage-chaudiere-frisquet-eco-radio-system-visio/19814/90
  
 # Requirement
 

@@ -2,7 +2,7 @@
 |---|---|---|---|
 | 1 | 0x80 | Adresse de destination | Chaudière |
 | 2 | 0x20| Adresse de source | Sonde |
-| 3 |  | Request Id | accusé de reception |
+| 3 |  | Request Id | Défini lors de la phase d'association |
 | 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
 | 6 | 0x17 |  |  |

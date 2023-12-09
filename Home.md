@@ -13,14 +13,14 @@ It will automatically create a sensor named "Payload frisquet" in Home assistant
 to retrieve the boiler id you have to: 
 
 1. put this code on the heltec_wifi_lora_32_V3
+```bash
+#include <Arduino.h>
+#include <RadioLib.h>
 
-<#include <Arduino.h>
-<#include <RadioLib.h>
-<
-<SX1262 radio = new Module(SS, DIO0, RST_LoRa, BUSY_LoRa); 
-<
-<void setup() {
-<    Serial.begin(115200);
+SX1262 radio = new Module(SS, DIO0, RST_LoRa, BUSY_LoRa); 
+
+void setup() {
+    Serial.begin(115200);
     int state = radio.beginFSK();
     state = radio.setFrequency(868.96);
     state = radio.setBitRate(25.0);
@@ -42,3 +42,4 @@ void loop() {
         Serial.println("");
     }
 }
+```

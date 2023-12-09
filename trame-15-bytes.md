@@ -5,12 +5,13 @@
 | 3 |  | Request Id | accusé de reception |
 | 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
-| 6-7 | 0x17 0x03 |  |  |
-| 8 |  |  |  | 
-| 9 |  | Année | `23` | 
-| 10 |  | Mois | `03` | 
-| 11 |  | Jour | `29` | 
-| 12 |  | Heure | `16` | 
-| 13 |  | Minute | `29` | 
-| 14 |  | Seconde | `48` | 
+| 6 | 0x17 |  |  |
+| 7 | 0x03 |  |  |
+| 8 |  | Année | `23` | 
+| 9 |  | Mois | `03` | 
+| 10 |  | Jour | `29` | 
+| 11 |  | Heure | `16` | 
+| 12 |  | Minute | `29` | 
+| 13 |  | Seconde | `48` | 
+| 14 |  | Mode de chauffe | 20= réduit, 28= confort | 
 | 15 |  | numéro séquentiel quotidien | change tous les jours a minuit|

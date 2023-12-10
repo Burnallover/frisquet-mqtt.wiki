@@ -1,3 +1,23 @@
+Satellite
+
+| Byte | Valeur | Description        | Commentaire             |
+|------|--------|--------------------|-------------------------|
+| 1-3  | [u8; 3] | Static Part        | Three-byte array        |
+| 4    | u8     | Unknown1           | One-byte value          |
+| 5-7  | [u8; 3] | Static Part End    | Three-byte array        |
+| 8    | u8     | Unknown2           | One-byte value          |
+| 9-10 | [u8; 2] | Message Static Part| Two-byte array          |
+| 11-12| i16    | Temperature        | Two-byte signed integer |
+| 13-14| i16    | Consigne            | Two-byte signed integer |
+| 15   | u8     | Unknown Mode 1     | One-byte value, 3 bits  |
+| 15   | bool   | Hors Gel           | One-bit boolean         |
+| 15   | u8     | Unknown Mode 2     | One-byte value, 2 bits  |
+| 15   | bool   | Derogation         | One-bit boolean         |
+| 15   | bool   | Soleil             | One-bit boolean         |
+| 16-17| [u8; 2] | Signature         | Two-byte array          |
+
+Sonde
+
 | Byte | Valeur | Description | Commentaire |
 |---|---|---|---|
 | 1 | 0x80 | Adresse de destination | Chaudière |
@@ -17,3 +37,4 @@
 | 15 |  | | |
 | 16 |  | Signe temp |  | 
 | 17 |  | Température | `48` | 
+

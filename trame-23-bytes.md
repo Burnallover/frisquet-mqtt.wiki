@@ -4,7 +4,7 @@
 | 1 | 0x80 | Adresse de destination | Chaudière |
 | 2 | 0x08 | Adresse de source | Satellite |
 | 3 | 0x6E | Request Id | échange chaudière satellite définie lors de la phase d'association |
-| 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
+| 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange. Identique au précédent si c'est une réponse |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
 | 6 | 0x17 | Type de message constant | 0x17=std |
 | 7 | 0x03 | Type de message |  |

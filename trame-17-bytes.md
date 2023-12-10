@@ -2,9 +2,14 @@ Satellite
 
 | Byte | Valeur | Description        | Commentaire             |
 |------|--------|--------------------|-------------------------|
-| 1-3  | [u8; 3] | Static Part        | Three-byte array        |
-| 4    | u8     | Unknown1           | One-byte value          |
-| 5-7  | [u8; 3] | Static Part End    | Three-byte array        |
+| 0 | 0x11 | Nombre de bytes dans le message | 17 |
+| 1 | 0x80 | Adresse de destination | Chaudière |
+| 2 | 0x20| Adresse de source | Sonde |
+| 3 |  | Request Id | Défini lors de la phase d'association |
+| 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
+| 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
+| 6 | 0x17 | Type de message | constant  |
+| 7 | 0xA0 | Type de message | constant  |
 | 8    | u8     | Unknown2           | One-byte value          |
 | 9-10 | [u8; 2] | Message Static Part| Two-byte array          |
 | 11-12| i16    | Temperature        | Two-byte signed integer |

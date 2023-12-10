@@ -20,13 +20,14 @@ Sonde
 
 | Byte | Valeur | Description | Commentaire |
 |---|---|---|---|
+| 0 | 0x11 | Nombre de bytes dans le message | 17 |
 | 1 | 0x80 | Adresse de destination | Chaudière |
 | 2 | 0x20| Adresse de source | Sonde |
 | 3 |  | Request Id | Défini lors de la phase d'association |
 | 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |
-| 6 | 0x17 |  |  |
-| 7 | 0x03 |  |  |
+| 6 | 0x17 | Type de message | constant  |
+| 7 |  | |  |
 | 8 |  | |  | 
 | 9 |  | |  | 
 | 10 |  | |  | 
@@ -35,6 +36,6 @@ Sonde
 | 13 |  | |  | 
 | 14 |  | |  | 
 | 15 |  | | |
-| 16 |  | Signe temp |  | 
-| 17 |  | Température | `48` | 
+| 16 | 0x00 | temperature négative ou positive | quelle valeur quand négative?  | 
+| 17 | 0xBF  | Température | `191` | 
 

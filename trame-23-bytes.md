@@ -1,5 +1,6 @@
 | Byte | Valeur | Description | Commentaire |
 |---|---|---|---|
+| 0 | 0x80 |Nombre de bytes dans le message | 23|
 | 1 | 0x80 | Adresse de destination | Chaudière |
 | 2 | 0x08 | Adresse de source | Satellite |
 | 3 | 0x6E | Request Id | échange chaudière satellite définie lors de la phase d'association |
@@ -13,8 +14,8 @@
 | 11 |  | |  | 
 | 12 |  | |  | 
 | 13 |  | |  | 
-| 14 |  |  |  | |
-| 15 |  |  | |
+| 14 |  | |  | 
+| 15 |  | |  |
 | 16-17 | 0x00 0xD6 | Température intérieure x10 | (codé sur xx bits ???) |
 | 18-19 | 0x00 0xAF | Température consigne x10 | (codé sur xx bits ???) |
 | 20 | 0x00 | Inconnu | |

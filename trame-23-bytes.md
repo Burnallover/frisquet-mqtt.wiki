@@ -1,6 +1,6 @@
 | Byte | Valeur | Description | Commentaire |
 |---|---|---|---|
-| 0 | 0x80 |Nombre de bytes dans le message | 23|
+| 0 | 0x17 |Nombre de bytes dans le message | 23|
 | 1 | 0x80 | Adresse de destination | Chaudière |
 | 2 | 0x08 | Adresse de source | Satellite |
 | 3 | 0x6E | Request Id | échange chaudière satellite définie lors de la phase d'association |

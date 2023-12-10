@@ -16,8 +16,8 @@
 | 13 |  | |  | 
 | 14 |  | |  | 
 | 15 |  | |  |
-| 16-17 | 0x00 0xD6 | Température intérieure x10 | le premier byte doit servir a déterminé la polarité (+ ou -) |
-| 18-19 | 0x00 0xAF | Température consigne x10 | le premier byte doit servir a déterminé la polarité (+ ou -) |
+| 16-17 | 0x00 0xD6 | Température intérieure x10 | le premier byte doit servir à déterminer la polarité (+ ou -) |
+| 18-19 | 0x00 0xAF | Température consigne x10 | le premier byte doit servir à déterminer la polarité (+ ou -) |
 | 20 | 0x00 | Inconnu | |
 | 21 | 0x20 | Mode | 0x20= mode auto, bit 0=IN, bit 1 =OUT,bit 2=?, bit 3= ?, bit 4= Hors Gel, bit 5= Auto |
 | 22-23 | 0x00 0x00 | Inconnu | |

@@ -8,7 +8,7 @@
 | 5 | 0x81 | | demande=0x01, réponse=0x81) |
 | 6 | 0x17 | Type de message constant | 0x17=std  |
 | 7 | 0xA0 0x2A  | Type de message constant  | Satellite = A0 réponse chaudiere 2A  |
-| 8-9 | 0x00 0x61 | Température extérieure x10 ? | 0x61 = 9,7 (codé sur xx bits ???) |
+| /!\ 8-9 | 0x00 0x61 | Température extérieure x10 ? a vérifier | 0x61 = 9,7 (codé sur xx bits ???) |
 | 10-11 | 0x00 0x00 | Inconnu | |
 | 12-16 | 23 12 10 12 40 12 | YY MM DD HH MM SS | |
 | 20-21 | 0x00 0xD6 | Température intérieure x10 | 0xD6 = 21,4 (codé sur xx bits ???) |

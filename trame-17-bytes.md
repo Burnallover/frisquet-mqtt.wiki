@@ -4,7 +4,7 @@ Satellite
 |------|--------|--------------------|-------------------------|
 | 0 | 0x11 | Nombre de bytes dans le message | 17 |
 | 1 | 0x80 | Adresse de destination | Chaudière |
-| 2 | 0x20| Adresse de source | Sonde |
+| 2 | 0x20| Adresse de source | Satellite|
 | 3 |  | Request Id | Défini lors de la phase d'association |
 | 4 | 0x10 | Numéro de message | Incrémenté à chaque nouvel échange |
 | 5 | 0x01 | Type de message | demande=0x01, réponse=0x81 |

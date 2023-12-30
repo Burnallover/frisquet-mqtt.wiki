@@ -1,6 +1,7 @@
-This arduino code is made for a heltec_wifi_lora_32_V3 to receive the Payload of a Boiler Frisquet.
-It will automatically create three sensor in Home Assistant. one for the actual temperature, one for the setpoint temperature, and one containing the payload received. Most of this code was found on https://forum.hacf.fr/t/pilotage-chaudiere-frisquet-eco-radio-system-visio/19814
-
+This arduino code is made for a heltec_wifi_lora_32_V3. 
+It will automatically create three sensor in Home Assistant. one for the actual temperature, one for the setpoint temperature, and one containing the payload received.
+Most of this code was found on https://forum.hacf.fr/t/pilotage-chaudiere-frisquet-eco-radio-system-visio/19814/90
+ 
 # Requirement
 
 1. Mosquitto broker installed and linked with Home assistant
@@ -11,9 +12,9 @@ It will automatically create three sensor in Home Assistant. one for the actual 
 
 # how to retrieve the boiler's network ID
 
-to retrieve the boiler's network ID you have to: 
+To retrieve the boiler's network ID you have to: 
 
-1. put this code on the heltec_wifi_lora_32_V3
+1. Put this code on the heltec_wifi_lora_32_V3
 ```bash
 #include <Arduino.h>
 #include <RadioLib.h>
@@ -44,7 +45,7 @@ void loop() {
     }
 }
 ```
-Remove the Visio module from your boiler and readjust it. You'll see on your Heltec console that lines will be received.
+2. Remove the Visio module from your boiler and readjust it. You'll see on your Heltec console that lines will be received.
 
 ```bash
 RECEIVED [11] : 00 80 33 D8 02 41 04 NN NN NN NN 
@@ -55,19 +56,18 @@ The NN part is the boiler's network ID
 
 # Configuration
 
-When you know your boiler's network ID, you can use the code in this repository's main.cpp file to modify the following lines :
+When you know your boiler's network ID, you can use the code in this repository's main.cpp and config.h file, modify the following lines on config.h :
 ```bash
-11 // Configuration Wifi
-12 const char* ssid = "ssid wifi";  // Mettre votre SSID Wifi
-13 const char* password = "wifi password";  // Mettre votre mot de passe Wifi
-```
-```bash
-15 // Définition de l'adresse du broket MQTT
-16 const char* mqttServer = "192.168.XXX.XXX"; // Mettre l'ip du serveur mqtt
-17 const int mqttPort = 1883;
-18 const char* mqttUsername = "mqttUsername"; // Mettre le user mqtt
-19 const char* mqttPassword = "mqttPassword"; // Mettre votre mot de passe mqtt
-```
-```bash
-79 uint8_t network_id[] = {0xNN, 0xNN, 0xNN, 0xNN}; // remplacer NN par le network id de la chaudière
+ // Configuration Wifi
+ const char* ssid = "ssid wifi";  // Mettre votre SSID Wifi
+ const char* password = "wifi password";  // Mettre votre mot de passe Wifi
+
+ // Définition de l'adresse du broket MQTT
+ const char* mqttServer = "192.168.XXX.XXX"; // Mettre l'ip du serveur mqtt
+ const int mqttPort = 1883;
+ const char* mqttUsername = "mqttUsername"; // Mettre le user mqtt
+ const char* mqttPassword = "mqttPassword"; // Mettre votre mot de passe mqtt
+
+
+ uint8_t network_id[] = {0xNN, 0xNN, 0xNN, 0xNN}; // remplacer NN par le network id de la chaudière
 ```

@@ -33,45 +33,10 @@ exemple Lundi : 6 octets par jour = 48bits => 0.5heure/bit  (ex: Confort 8h30-9h
 19 | 05 |   |  
 20 | 25 |   |  
 21 | 00 |   |  
-22 | 00 |   |  
-23 | 00 |   |  
-24 | FF |   |  
-25 | FF |   |  
-26 | FF |   |  
-27 | 1F |   |  
-28 | 00 |   |  
-29 | C0 |   |  
-30 | FF |   |  
-31 | FF |   |  
-32 | FF |   |  
-33 | 1F |   |  
-34 | 00 |   |  
-35 | C0 |   |  
-36 | FF |   |  
-37 | FF |   |  
-38 | FF |   |  
-39 | 1F |   |  
-40 | 00 |   |  
-41 | C0 |   |  
-42 | FF |   |  
-43 | FF |   |  
-44 | FF |   |  
-45 | 1F |   |  
-46 | 00 |   |  
-47 | C0 |   |  
-48 | FF |   |  
-49 | FF |   |  
-50 | FF |   |  
-51 | 1F |   |  
-52 | 00 |   |  
-53 | C0 |   |  
-54 | FF |   |  
-55 | FF |   |  
-56 | FF |   |  
-57 | 3F |   |  
-58 | 00 |   |  
-59 | 80 |   |  
-60 | FF |   |  
-61 | FF |   |  
-62 | FF |   |  
-63 | 3F |   | 
+22 - 27 | 0080FFFFFF3F | programmation dimanche  |   
+28 - 33 | 0080FFFFFF3F | programmation lundi  |  
+34 - 39 | 0080FFFFFF3F | programmation mardi  |   
+40 - 45 | 0080FFFFFF3F | programmation mercredi  |   
+46 - 51 | 0080FFFFFF3F | programmation jeudi  |  
+52 - 57 | 0080FFFFFF3F | programmation vendredi  |  
+58 - 63 | 0080FFFFFF3F | programmation samedi  |  

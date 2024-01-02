@@ -14,7 +14,7 @@ exemple Lundi : 6 octets par jour = 48bits => 0.5heure/bit  (ex: Confort 8h30-9h
 |-----------|------------|-----------|------------|-----------|----------|
 |1h             |                 |8h30/9h30|               |       19h30|                |
 
-
+Trames de connect vers Chaudiere changement température
 
 | Bytes|  valeur  |     Description     | Commentaire|
 |-----------|------------|-----------|------------|

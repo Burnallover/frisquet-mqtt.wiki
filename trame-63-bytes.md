@@ -18,21 +18,15 @@ exemple Lundi : 6 octets par jour = 48bits => 0.5heure/bit  (ex: Confort 8h30-9h
 
 | Bytes|  valeur  |     Description     | Commentaire|
 |-----------|------------|-----------|------------|
-|    01   |   80    |                     |           |
-|    02   |   7E    |                     |           |
-|    03   |   4B    |                     |           |
-|    04   |   D8    |                     |           |
-|    05   |   08    |                     |           |
-|    06   |   17    |                     |           |
-|    07   |   A1    |                     |           |
-|    08   |   54    |                     |           |
-|    09   |   00    |                     |           |
-|    10   |   18    |                     |           |
-|    11   |   A1    |                     |           |
-|    12   |   54    |                     |           |
-|    13   |   00    |                     |           |
-|    14   |   18    |                     |           |
-|    15   |   30    |                     |           |
+|    01   |   80    |Adresse de destination|           |
+|    02   |   7E    |Adresse source|           |
+|    03   |   4B    |Request Id|           |
+|    04   |   D8    |Numéro de message|           |
+|    05   |   08    |Destinataire final|           |
+|    06   |   17    |Types ?|           |
+|    07 - 10  |   A1540015    |     ?                |           |
+|    11 - 14 |   A1540018    |      ?               |           |
+|    15   |   30    |      nb de bytes restant      |           |
 |    16   |   8C    |                     |           |
 |    17   |   78    |                     |           |
 |    18   |   46    |                     |           |

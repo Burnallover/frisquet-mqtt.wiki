@@ -24,7 +24,7 @@ exemple Lundi : 6 octets par jour = 48bits => 0.5heure/bit  (ex: Confort 8h30-9h
 |    04   |   D8    |Numéro de message|           |
 |    05   |   08    |Destinataire final|           |
 |    06   |   17    |Types ?|           |
-|    07 - 10  |   A1540015    |     ?                |           |
+|    07 - 10  |   A1540018    |     ?                |           |
 |    11 - 14 |   A1540018    |      ?               |           |
 |    15   |   30    |      nb de bytes restant      |           |
 16 | 8C | Température confort  |  

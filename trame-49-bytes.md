@@ -1,3 +1,5 @@
+les températures sont encodées en tant qu'entiers signés sur 16 bits, avec une multiplication par 10 pour inclure une précision décimale, et en utilisant le format complément à deux pour les valeurs négatives.
+
 | Byte | Value | Description | Comment |
 |---|---|---|---|
 | 0 | | Nombre de bytes dans le message | 49 |

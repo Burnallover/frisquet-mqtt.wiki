@@ -27,11 +27,10 @@ exemple Lundi : 6 octets par jour = 48bits => 0.5heure/bit  (ex: Confort 8h30-9h
 |    07 - 10  |   A1540015    |     ?                |           |
 |    11 - 14 |   A1540018    |      ?               |           |
 |    15   |   30    |      nb de bytes restant      |           |
-16 | 8C |   |  
-17 | 78 |   |  
-18 | 46 |   |  
-19 | 05 |   |  
-20 | 25 |   |  
+16 | 8C | Température confort  |  
+17 | 78 | Température réduit |  
+18 | 46 | Température Hors gel  |  
+19 -20| 05 25|  Mode de chauffage | Confort ? 
 21 | 00 |   |  
 22 - 27 | 0080FFFFFF3F | programmation dimanche  |   
 28 - 33 | 0080FFFFFF3F | programmation lundi  |  
